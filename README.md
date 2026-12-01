@@ -5,3 +5,5 @@ Wlasny dock w stylu macOS dla Windows 11: dock, pasek jasnosci, Spotlight, widge
 **Pobierz:** zakladka Releases -> `SzDock-Setup.exe`, potem uruchom `SzDock-Setup.exe --instaluj`.
 
 To repozytorium zawiera tylko wydania (instalator). SZykAI.
+
+💬 **Discord SZykAI** (pomoc, zgłaszanie błędów i nowości): https://discord.gg/wGD4RMbFu2
